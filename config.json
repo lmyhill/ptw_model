@@ -1,0 +1,25 @@
+{
+  "material": {
+    "youngs_modulus": 200000.0,
+    "melting_temperature": 1800.0,
+    "reference_strain_rate": 1.0,
+    "yield_strength_initial": 300.0,
+    "yield_strength_saturation": 180.0,
+    "saturation_strength_initial": 120.0,
+    "saturation_strength_saturation": 80.0,
+    "kappa": 0.2,
+    "beta0": 8.0,
+    "beta1": 0.2
+  },
+  "simulation": {
+    "temperature": 300.0,
+    "strain_rate": 1.0,
+    "maximum_plastic_strain": 0.5,
+    "steps": 100
+  },
+  "sweep": {
+    "simulation.temperature": [300.0, 600.0],
+    "simulation.strain_rate": [1.0, 1000.0]
+  },
+  "output_directory": "output"
+}
